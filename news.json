@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "¡Bienvenido a PokeReport!",
+    "description": "Launcher migrado a Python. Más estable, con audio e idioma español garantizados. Ahora con CustomSkinLoader integrado.",
+    "image": "https://via.placeholder.com/400x200/4bb4e9/ffffff?text=PokeReport+Python",
+    "date": "2025-10-31",
+    "link": "https://discord.gg/njfPQMAhQV"
+  },
+  {
+    "id": 2,
+    "title": "Sistema de Skins Mejorado",
+    "description": "Soporta TLauncher, CustomSkinLoader, skins personalizadas y más. Sube tu propia skin con el botón 📤",
+    "image": "https://via.placeholder.com/400x200/10b981/ffffff?text=Custom+Skins",
+    "date": "2025-10-31",
+    "link": "#"
+  },
+  {
+    "id": 3,
+    "title": "120+ Mods de Cobblemon",
+    "description": "Captura, entrena y batalla con Pokémon en Minecraft. Mega evoluciones, gimnasios y mucho más.",
+    "image": "https://via.placeholder.com/400x200/fdd835/000000?text=Cobblemon",
+    "date": "2025-10-30",
+    "link": "https://discord.gg/njfPQMAhQV"
+  }
+]
